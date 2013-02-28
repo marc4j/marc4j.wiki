@@ -1,0 +1,3 @@
+Welcome to the marc4j.
+Current CI status for HEAD is  !https://travis-ci.org/marc4j/marc4j.png?branch=master!:https://travis-ci.org/marc4j/marc4j
+
