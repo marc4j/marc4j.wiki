@@ -1,7 +1,7 @@
 
 ##A Proposal to serialize MARC in JSON
 
-Note: to see the backstory and justification of this proposal, please [see the preceding post.](https://rossfsinger.com/blog/2010/09/for-your-consideration-yet-another-marc-in-json-proposal-pt-1)
+Note: to see the backstory and justification of this proposal, please [see this blog post.](https://rossfsinger.com/blog/2010/09/for-your-consideration-yet-another-marc-in-json-proposal-pt-1)
 
 MARC-in-JSON is a proposed JSON schema for representing MARC records as JSON. It is the outgrowth of working with MARC data in MongoDB and is intended to be both a faithful representation of MARC as well as a logical and useful model to work natively in JSON-centric environments. Ideally, this serialization could eventually replace binary MARC as the default format. The round trip of a MARC-in-JSON record from MARC to JSON back to MARC is lossless and preserves field/subfield order.
 
@@ -336,8 +336,7 @@ The same bibliographic record serialized as MARC-in-JSON would appear as follows
                     {
                         "a":"Blowin' in the wind -- Girl from the north country -- Masters of war -- Down the highway -- Bob Dylan's blues -- A hard rain's a-gonna fall -- Don't think twice,
                          it's all right -- Bob Dylan's dream -- Oxford town -- Talking World War III blues -- Corrina,
-                         Corrina -- Honey,
-                         just allow me one more chance -- I shall be free."
+                         Corrina -- Honey, just allow me one more chance -- I shall be free."
                     }
                 ],
                 "ind1":"0",
