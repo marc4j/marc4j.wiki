@@ -7,5 +7,3 @@ MARC4J provides readers and writers for MARC and MARC XML. A {@link org.marc4j.M
 Although MARC4J is primarily designed for Java development you can use the command-line utilities {@link org.marc4j.util.MarcXmlDriver} and {@link org.marc4j.util.XmlMarcDriver} to convert between MARC and MARCXML. It is also possible to pre or post process the result using XSLT, for example to convert directly from MODS to MARC or from MARC to MODS.
 
 The source code is published under version 2.1 of the [GNU Lesser General Public License](http://www.gnu.org/copyleft/lesser.html). In brief, this means there's no warranty and you can do anything you like with it. The text of the license is included in the distribution. If you make changes to MARC4J and redistribute those changes, then you must publish your modified version under the LGPL.
-
-For more information about the MARC4J project visit [http://marc4j.tigris.org](http://marc4j.tigris.org).
