@@ -507,8 +507,8 @@ MARC-in-JSON records MUST conform to the following JSON schema:
 ### Record objects
 The base representation of the MARC record. It **MUST** be a JSON object with two properties:
 
--        leader, which **MUST** be a string, exactly 24 characters in length.
--        fields, an array which **MUST** only contain control field and variable field objects.
+* leader, which **MUST** be a string, exactly 24 characters in length.
+* fields, an array which **MUST** only contain control field and variable field objects.
 
 Record objects **MAY** be contained in a JSON array.
 
@@ -520,9 +520,9 @@ MARC control fields **MUST** be represented as a JSON object with a single key/v
 
 Variable fields MUST be represented as JSON objects with a single key/value pair. The key **MUST** be a string conforming to a valid MARC field tag value (generally three alphanumeric characters). The value of the object **MUST** be a JSON object with three properties:
 
--        ind1: a one (1) character string representing the 1st MARC field indicator
--        ind2: a one (1) character string representing the 2nd MARC field indicator
--        subfields: an array containing at least one subfield object
+* ind1: a one (1) character string representing the 1st MARC field indicator
+* ind2: a one (1) character string representing the 2nd MARC field indicator
+* subfields: an array containing at least one subfield object
 
 ### Subfield objects
 
