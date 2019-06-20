@@ -502,9 +502,9 @@ MARC-in-JSON records MUST conform to the following JSON schema:
 
 [Download this schema.](https://rossfsinger.com/files/marc-schema.json)
 
-##MARC-in-JSON consists of four (4) object types:
+## MARC-in-JSON consists of four (4) object types:
 
-###Record objects
+### Record objects
 The base representation of the MARC record. It **MUST** be a JSON object with two properties:
 
 -        leader, which **MUST** be a string, exactly 24 characters in length.
@@ -512,11 +512,11 @@ The base representation of the MARC record. It **MUST** be a JSON object with tw
 
 Record objects **MAY** be contained in a JSON array.
 
-###Control field objects
+### Control field objects
 
 MARC control fields **MUST** be represented as a JSON object with a single key/value pair. The key **MUST** be a string conforming to a valid MARC field tag value (generally three alphanumeric characters). The value of the object **MUST** be a string.
 
-###Variable field objects
+### Variable field objects
 
 Variable fields MUST be represented as JSON objects with a single key/value pair. The key **MUST** be a string conforming to a valid MARC field tag value (generally three alphanumeric characters). The value of the object **MUST** be a JSON object with three properties:
 
@@ -524,7 +524,7 @@ Variable fields MUST be represented as JSON objects with a single key/value pair
 -        ind2: a one (1) character string representing the 2nd MARC field indicator
 -        subfields: an array containing at least one subfield object
 
-###Subfield objects
+### Subfield objects
 
 MARC subfields MUST be represented as JSON objects with a single key/value pair. The key **MUST** be a string conforming to a valid MARC subfield code value (generally a single alphanumeric character). The value **MUST** be a string representing the value of the subfield. A subfield object **MUST** only appear in a variable field object subfields array.
 
