@@ -1,5 +1,5 @@
 
-##A Proposal to serialize MARC in JSON
+## A Proposal to serialize MARC in JSON
 
 Note: to see the backstory and justification of this proposal, please [see this blog post.](https://rossfsinger.com/blog/2010/09/for-your-consideration-yet-another-marc-in-json-proposal-pt-1)
 
