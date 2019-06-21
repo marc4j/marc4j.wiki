@@ -5,8 +5,8 @@ java -jar marc4j-2.8.3.jar <command> <options> inputfile.mrc
 Commands:
 
 * marcdiff (org.marc4j.util.MarcDiff)
-* getrecord (org.marc4j.util.RawRecordReader)
-* getids (org.marc4j.util.RawRecordReader) "-id"
+* `getrecord`: extract record(s) from a file of binary MARC records (org.marc4j.util.RawRecordReader)
+* `getids`: extract only the ids from a file of binary MARC records (org.marc4j.util.RawRecordReader) "-id"
 * marcsort (org.marc4j.util.MarcSorter)
 * marcupdate (org.marc4j.util.MarcMerger)
 * printrecord (org.marc4j.util.RecordIODriver) "-convert", "text"
