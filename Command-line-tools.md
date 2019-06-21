@@ -17,3 +17,13 @@ Commands:
 * `marcsplit`: split a file of binary MARC records into smaller chunks (org.marc4j.util.SplitFile)
 * `marcpatcher`: patch the location fields in a MARC record (org.marc4j.util.MarcPatcher)
 * `mergesummary`: merge summary holdings into the corresponding MARC record (org.marc4j.util.MergeSummaryHoldings)
+
+## getrecord
+
+* `-skip <num>` the number of records to skip over without processing (default 0)
+* `-num <num>` the number of records to process (default all of them)
+* `-nomerge` disable the automatic merging of subsequent records that have the same id
+* `-id` instead of outputting the record data, only output the id of the records
+* `-h <pattern>` a regex specifying field tags. Only those records that have one of the specified field tag(s) will be returned.
+* `<pattern>` a regex specifying record ids. Only those records whose id matches the pattern will be returned
+* `<filename.txt>` the name of a file containing records ids, (one per line). Only those records whose id matches one of the ids in that file will be returned
