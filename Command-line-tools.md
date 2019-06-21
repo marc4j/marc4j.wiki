@@ -4,16 +4,16 @@ java -jar marc4j-2.8.3.jar <command> <options> inputfile.mrc
 
 Commands:
 
-* marcdiff (org.marc4j.util.MarcDiff)
+* `marcdiff`: compare to files of MARC records showing the differences (org.marc4j.util.MarcDiff)
 * `getrecord`: extract record(s) from a file of binary MARC records (org.marc4j.util.RawRecordReader)
 * `getids`: extract only the ids from a file of binary MARC records (org.marc4j.util.RawRecordReader) "-id"
-* marcsort (org.marc4j.util.MarcSorter)
-* marcupdate (org.marc4j.util.MarcMerger)
-* printrecord (org.marc4j.util.RecordIODriver) "-convert", "text"
-* to_xml (org.marc4j.util.RecordIODriver) "-convert", "xml"
-* to_utf8 (org.marc4j.util.RecordIODriver) "-convert", "utf8"
-* marcbreaker (org.marc4j.util.RecordIODriver) "-convert", "mrk8"
-* to_marc8 (org.marc4j.util.RecordIODriver) "-convert", "marc8"
-* marcsplit (org.marc4j.util.SplitFile)
-* marcpatcher (org.marc4j.util.MarcPatcher)
-* mergesummary (org.marc4j.util.MergeSummaryHoldings)
+* `marcsort`: sort a file of binary MARC records based on the control numbers (org.marc4j.util.MarcSorter)
+* `marcupdate`: merge a set of changes (add, edits and deletes) into a file of binary MARC records (org.marc4j.util.MarcMerger)
+* `printrecord`: read records and print them in a human readable form (org.marc4j.util.RecordIODriver) "-convert", "text"
+* `to_xml`: convert records into MARCXML (org.marc4j.util.RecordIODriver) "-convert", "xml"
+* `to_utf8`: convert records into binary MARC records using the UTF8 character encoding (org.marc4j.util.RecordIODriver) "-convert", "utf8"
+* `marcbreaker`: convert records into MarcEdit ASCII encoding (using the UTF8 character encoding) (org.marc4j.util.RecordIODriver) "-convert", "mrk8"
+* `to_marc8`: convert records into binary MARC records using the MARC8 character encoding (org.marc4j.util.RecordIODriver) "-convert", "marc8"
+* `marcsplit`: split a file of binary MARC records into smaller chunks (org.marc4j.util.SplitFile)
+* `marcpatcher`: patch the location fields in a MARC record (org.marc4j.util.MarcPatcher)
+* `mergesummary`: merge summary holdings into the corresponding MARC record (org.marc4j.util.MergeSummaryHoldings)
