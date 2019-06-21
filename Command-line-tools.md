@@ -64,3 +64,14 @@ org.marc4j.util.RecordIODriver [-options] <file.json>
 * `-out <file>` Output to <file> instead of stdout
 * `-help <option>` more verbose help message about the specified option
 * `-usage` = this message
+
+## marcsplit
+
+```
+org.marc4j.util.SplitFile [-options] <file.mrc>
+```
+
+* `-help` print this message
+* `-count <num>` max number of records in an output file (default: 100)
+* `-out` basename for output files (default: ouput)
+* `-usage` print usage info (same as `-help`)
