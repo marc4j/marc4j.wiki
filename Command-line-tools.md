@@ -42,3 +42,25 @@ marcdiff  [-options] <file1.mrc> <file2.mrc>
 * `-h <pattern>` a regex specifying field tags. Only those records that have one of the specified field tag(s) will be returned.
 * `<pattern>` a regex specifying record ids. Only those records whose id matches the pattern will be returned
 * `<filename.txt>` the name of a file containing records ids, (one per line). Only those records whose id matches one of the ids in that file will be returned
+
+## to_xml, to_utf8, to_marc8
+
+```
+org.marc4j.util.RecordIODriver [-options] <file.mrc>
+org.marc4j.util.RecordIODriver [-options] <file.xml>
+org.marc4j.util.RecordIODriver [-options] <file.json>
+```
+
+* `-convert <format>` Produce output in the specified format. Valid formats are: xml, json, utf8, marc8, mrk8, ncr, text
+* `-encoding <inputFile encoding>` expected character encoding of input file
+* `-normalize` perform Unicode normalization
+* `-combine` combine consecutive that have the same record id
+* `-errors` only output records that are flagged as containing errors
+* `-noerrors` only output records that are NOT flagged as containing errors
+* `-delete <fields>` a colon-spearated list of fields/subfields to delete from the records that are read
+* `-edit <file.properties>` apply all the edits specified in the file <file.properties> to the records
+* `-matches <pattern>` only output records that match the specified pattern
+* `-notmatches <pattern>` only output records that do not match the specified pattern
+* `-out <file>` Output to <file> instead of stdout
+* `-help <option>` more verbose help message about the specified option
+* `-usage` = this message
