@@ -18,6 +18,21 @@ Commands:
 * `marcpatcher`: patch the location fields in a MARC record (org.marc4j.util.MarcPatcher)
 * `mergesummary`: merge summary holdings into the corresponding MARC record (org.marc4j.util.MergeSummaryHoldings)
 
+## marcdiff
+
+```
+marcdiff  [-options] <file1.mrc> <file2.mrc>
+```
+
+* `-v` Write verbose output
+* `-mrc` Write out binary MARC records that are different from one file to the other
+* `-mrc1` Write out binary MARC records from the first file only that are new or different from the corresponding record in file 2
+* `-mrc2` Write out binary MARC records from the second file only that are new or different from the corresponding record in file 1
+* `-color:<color>`
+* `-nc` Simply compare files based on the position of binary MARC records, rather than checking for correspondence of record ids
+* `-cnt` Simply count the differences between the files without showing them
+* `-usage` print help
+
 ## getrecord
 
 * `-skip <num>` the number of records to skip over without processing (default 0)
