@@ -47,6 +47,34 @@ java -jar marc4j-2.8.3.jar getrecord [options] inputfile.mrc
 * `<pattern>` a regex specifying record ids. Only those records whose id matches the pattern will be returned
 * `<filename.txt>` the name of a file containing records ids, (one per line). Only those records whose id matches one of the ids in that file will be returned
 
+## getids
+
+Alias for getrecord with `-id` parameter.
+
+## marcsort
+
+```
+java -jar marc4j-2.8.3.jar marcsort [-options] inputfile.mrc
+```
+
+* `-v` write verbose output
+* `-c` Merely check whether a file is sorted or not
+* `-q` In conjunction with -c check whether the file is sorted, but don't generate any output, just set the return code (0 = sorted) (-1 = not sorted)
+* `-usage` this message
+
+## marcupdate
+
+* `-v` verbose
+* `-vv` very verbose
+* `-min [record ID]`
+* `-max [record ID]`
+* `-new [new records output file]`
+* * `[...].del` If set, it deletes records instead of merge
+
+## printrecord
+
+Alias of getrecord with `-convert text` parameter
+
 ## to_xml, to_utf8, to_marc8
 
 ```
@@ -67,6 +95,10 @@ java -jar marc4j-2.8.3.jar <to_xml|to_utf8|to_marc8> [options] <inputfile.mrc|in
 * `-help <option>` more verbose help message about the specified option
 * `-usage` = this message
 
+## marcbreaker
+
+Alias of getrecord with `-convert mrk8` parameter
+
 ## marcsplit
 
 ```
@@ -77,3 +109,16 @@ java -jar marc4j-2.8.3.jar marcsplit [-options] inputfile.mrc
 * `-count <num>` max number of records in an output file (default: 100)
 * `-out` basename for output files (default: ouput)
 * `-usage` print usage info (same as `-help`)
+
+## marcpatcher
+
+## mergesummary
+
+```
+java -jar marc4j-2.8.3.jar mergesummary [-options] -s marcMhldFile.mrc marcBibsFile.mrc
+```
+
+* `-v` verbose
+* `-v` very verbose
+* `-a` write the bib record to stdout even if it wasn't changed
+* `-s` the name of the file containing MARC MHLD records
