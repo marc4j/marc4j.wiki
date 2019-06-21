@@ -21,7 +21,7 @@ Commands:
 ## marcdiff
 
 ```
-marcdiff  [-options] <file1.mrc> <file2.mrc>
+java -jar marc4j-2.8.3.jar marcdiff  [-options] <file1.mrc> <file2.mrc>
 ```
 
 * `-v` Write verbose output
@@ -35,6 +35,10 @@ marcdiff  [-options] <file1.mrc> <file2.mrc>
 
 ## getrecord
 
+```
+java -jar marc4j-2.8.3.jar getrecord [options] inputfile.mrc
+```
+
 * `-skip <num>` the number of records to skip over without processing (default 0)
 * `-num <num>` the number of records to process (default all of them)
 * `-nomerge` disable the automatic merging of subsequent records that have the same id
@@ -46,9 +50,7 @@ marcdiff  [-options] <file1.mrc> <file2.mrc>
 ## to_xml, to_utf8, to_marc8
 
 ```
-org.marc4j.util.RecordIODriver [-options] <file.mrc>
-org.marc4j.util.RecordIODriver [-options] <file.xml>
-org.marc4j.util.RecordIODriver [-options] <file.json>
+java -jar marc4j-2.8.3.jar <to_xml|to_utf8|to_marc8> [options] <inputfile.mrc|inputfile.xml|inputfile.json>
 ```
 
 * `-convert <format>` Produce output in the specified format. Valid formats are: xml, json, utf8, marc8, mrk8, ncr, text
@@ -68,7 +70,7 @@ org.marc4j.util.RecordIODriver [-options] <file.json>
 ## marcsplit
 
 ```
-org.marc4j.util.SplitFile [-options] <file.mrc>
+java -jar marc4j-2.8.3.jar marcsplit [-options] inputfile.mrc
 ```
 
 * `-help` print this message
